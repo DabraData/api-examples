@@ -199,7 +199,7 @@ requisicao devolve o exemplo do endpoint sem custo.
 - Documentacao: https://dabradata.com/docs
 - Precos: https://dabradata.com/pricing
 - Criar conta: https://app.dabradata.com/signup
-- Suporte: contato@dabradata.com ou WhatsApp https://wa.me/5511955046485
+- Suporte: contato@dabradata.com ou WhatsApp https://wa.me/5511991220174
 
 ## Contribuindo
 
